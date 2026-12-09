@@ -7,4 +7,19 @@
 # source path, so no force marker is needed.
 #
 # Syntax: [source] [destination] [code]
+#
+# Retired pre-2026-11-28 posts -> closest current successor. The nvnest.com
+# Worker (worker/blog-proxy.js, REDIRECTS map) answers these at the edge; the
+# rules below mirror them at the origin.
+/post/ap-team-should-verify-data/ /post/prove-who-approved-a-document/ 301
+/post/automate-bill-of-lading/ /post/organize-client-financial-documents/ 301
+/post/click-the-number/ /post/what-is-click-to-source/ 301
+/post/cut-invoice-processing/ /post/collect-client-invoices-through-whatsapp/ 301
+/post/extracting-supply-documents/ /post/organize-client-financial-documents/ 301
+/post/extract-invoice-total/ /post/correct-an-incorrect-invoice-total/ 301
+/post/handle-mismatched/ /post/conflicting-dates-and-unclear-fields/ 301
+/post/handling-conflicting-dates/ /post/conflicting-dates-and-unclear-fields/ 301
+/post/how-to-automate-invoice/ /post/collect-client-invoices-through-whatsapp/ 301
+/post/most-reliable-way/ /post/collect-client-invoices-through-whatsapp/ 301
+/post/turning-supplier-invoices-into-clean-data/ /post/prepare-documents-for-export/ 301
 

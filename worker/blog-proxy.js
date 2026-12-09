@@ -15,22 +15,25 @@
 
 const BLOG_PREFIX = "/blog";
 
-// Retired posts removed from the Hugo source before 2026-11-28. Cloudflare Pages
+// Retired posts removed from the Hugo source before 2026-11-28, mapped to the
+// closest current post on the same topic. These URLs still earn impressions in
+// Search Console, so answer them at the edge with a 301 to the successor post
+// instead of serving stale Pages cache copies or a dead end. Cloudflare Pages
 // keeps deleted files in its edge cache for up to 7 days, and purging the
-// nvnest.com zone cannot clear the pages.dev cache. Answer these public paths at
-// the edge so stale copies stop being served immediately.
-const RETIRED_POSTS = new Set([
-  "/blog/post/ap-team-should-verify-data/",
-  "/blog/post/automate-bill-of-lading/",
-  "/blog/post/click-the-number/",
-  "/blog/post/cut-invoice-processing/",
-  "/blog/post/extracting-supply-documents/",
-  "/blog/post/extract-invoice-total/",
-  "/blog/post/handle-mismatched/",
-  "/blog/post/handling-conflicting-dates/",
-  "/blog/post/how-to-automate-invoice/",
-  "/blog/post/most-reliable-way/",
-  "/blog/post/turning-supplier-invoices-into-clean-data/",
+// nvnest.com zone cannot clear the pages.dev cache, so the redirect must
+// happen here. Mirrored as origin-relative rules in site/static/_redirects.
+const REDIRECTS = new Map([
+  ["/blog/post/ap-team-should-verify-data/", "/blog/post/prove-who-approved-a-document/"],
+  ["/blog/post/automate-bill-of-lading/", "/blog/post/organize-client-financial-documents/"],
+  ["/blog/post/click-the-number/", "/blog/post/what-is-click-to-source/"],
+  ["/blog/post/cut-invoice-processing/", "/blog/post/collect-client-invoices-through-whatsapp/"],
+  ["/blog/post/extracting-supply-documents/", "/blog/post/organize-client-financial-documents/"],
+  ["/blog/post/extract-invoice-total/", "/blog/post/correct-an-incorrect-invoice-total/"],
+  ["/blog/post/handle-mismatched/", "/blog/post/conflicting-dates-and-unclear-fields/"],
+  ["/blog/post/handling-conflicting-dates/", "/blog/post/conflicting-dates-and-unclear-fields/"],
+  ["/blog/post/how-to-automate-invoice/", "/blog/post/collect-client-invoices-through-whatsapp/"],
+  ["/blog/post/most-reliable-way/", "/blog/post/collect-client-invoices-through-whatsapp/"],
+  ["/blog/post/turning-supplier-invoices-into-clean-data/", "/blog/post/prepare-documents-for-export/"],
 ]);
 
 function toPublicPath(pathname) {
@@ -51,16 +54,14 @@ export default {
       return Response.redirect(target.toString(), 301);
     }
 
-    // Retired posts: never let the Pages edge cache serve an old copy.
-    if (RETIRED_POSTS.has(url.pathname)) {
-      return new Response("Gone\n", {
-        status: 410,
-        headers: {
-          "content-type": "text/plain; charset=utf-8",
-          "cache-control": "no-store",
-          "x-robots-tag": "noindex, nofollow",
-        },
-      });
+    // Retired posts: forward to the successor post (301) at the edge so the
+    // Pages edge cache never serves a stale copy of a deleted post.
+    const redirectTo = REDIRECTS.get(url.pathname);
+    if (redirectTo) {
+      const target = new URL(request.url);
+      target.pathname = redirectTo;
+      target.search = "";
+      return Response.redirect(target.toString(), 301);
     }
 
     // /blog reverse proxy
