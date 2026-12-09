@@ -21,8 +21,9 @@
   orphaned (no itemscope/itemtype wrapper) and therefore invalid.
 =========================================================================== */ -}}
 
-{{- $orgURL := site.Params.organizationURL | default "https://nvnest.com" -}}
-{{- $orgID := printf "%s#organization" $orgURL -}}
+{{- $orgURL := site.Params.organizationURL | default "https://nvnest.com/" -}}
+{{/* Must match the landing page Organization @id exactly: https://nvnest.com/#org */}}
+{{- $orgID := printf "%s#org" $orgURL -}}
 {{- $siteID := printf "%s#website" site.BaseURL -}}
 
 {{- /* Publisher entity */ -}}
@@ -39,13 +40,16 @@
 {{- with site.Params.sameAs -}}
   {{- $org = merge $org (dict "sameAs" .) -}}
 {{- end -}}
+{{- with site.Params.organizationEmail -}}
+  {{- $org = merge $org (dict "email" .) -}}
+{{- end -}}
 
 {{- /* Site entity */ -}}
 {{- $website := dict
       "@type" "WebSite"
       "@id" $siteID
       "url" site.BaseURL
-      "name" site.Title
+      "name" "Nvnest Blog"
       "inLanguage" site.LanguageCode
       "publisher" (dict "@id" $orgID)
 -}}

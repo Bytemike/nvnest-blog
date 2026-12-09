@@ -23,6 +23,24 @@ const BLOG_PREFIX = "/blog";
 // nvnest.com zone cannot clear the pages.dev cache, so the redirect must
 // happen here. Mirrored as origin-relative rules in site/static/_redirects.
 const REDIRECTS = new Map([
+  // Canonical blog index: /blog (200 duplicate) -> /blog/ (301). Without this,
+  // GSC reports /blog as "Alternate page with proper canonical tag".
+  ["/blog", "/blog/"],
+  // Retired pre-2026-11-28 tags that now 404 but still had impressions in GSC.
+  // Both slash and no-slash spellings are answered (Pages serves the no-slash
+  // form of other paths with a 308, but these paths no longer exist at all).
+  ["/blog/tags/accounts-payable/", "/blog/tags/bookkeeping/"],
+  ["/blog/tags/accounts-payable", "/blog/tags/bookkeeping/"],
+  ["/blog/tags/document-extraction/", "/blog/post/what-is-an-auditable-ai-document-workspace/"],
+  ["/blog/tags/document-extraction", "/blog/post/what-is-an-auditable-ai-document-workspace/"],
+  ["/blog/tags/invoice-automation/", "/blog/post/what-is-an-auditable-ai-document-workspace/"],
+  ["/blog/tags/invoice-automation", "/blog/post/what-is-an-auditable-ai-document-workspace/"],
+  ["/blog/tags/logistics/", "/blog/post/organize-client-financial-documents/"],
+  ["/blog/tags/logistics", "/blog/post/organize-client-financial-documents/"],
+  ["/blog/tags/supply-chain/", "/blog/post/organize-client-financial-documents/"],
+  ["/blog/tags/supply-chain", "/blog/post/organize-client-financial-documents/"],
+  ["/blog/tags/traceability/", "/blog/post/prove-who-approved-a-document/"],
+  ["/blog/tags/traceability", "/blog/post/prove-who-approved-a-document/"],
   ["/blog/post/ap-team-should-verify-data/", "/blog/post/prove-who-approved-a-document/"],
   ["/blog/post/automate-bill-of-lading/", "/blog/post/organize-client-financial-documents/"],
   ["/blog/post/click-the-number/", "/blog/post/what-is-click-to-source/"],
@@ -106,6 +124,16 @@ export default {
     // *.pages.dev host out of search results). Strip it here so the public
     // nvnest.com/blog pages stay indexable.
     headers.delete("x-robots-tag");
+
+    // Security headers on every blog response. The origin only sets
+    // X-Robots-Tag (see site/static/_headers), and the landing page serves
+    // X-Frame-Options from its own _headers — the blog previously had none.
+    // No CSP here: the pages rely on inline theme/header scripts and styles,
+    // so a CSP needs a nonce/hash pass of its own.
+    headers.set("X-Frame-Options", "SAMEORIGIN");
+    headers.set("X-Content-Type-Options", "nosniff");
+    headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+    headers.set("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=()");
 
     return new Response(response.body, {
       status: response.status,

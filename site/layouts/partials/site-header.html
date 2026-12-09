@@ -129,11 +129,12 @@
 
 <header class="nv-header" id="site-header">
   <div class="nv-header-inner">
-    <a class="nv-brand" href="{{- `` | absURL -}}">
+    <a class="nv-brand" href="{{- site.Params.organizationURL | default `https://nvnest.com/` -}}" aria-label="Nvnest — back to nvnest.com">
       <img src="{{- `favicon.svg` | absURL -}}" alt="" aria-hidden="true" />
       <span>{{- site.Title -}}</span>
     </a>
     <nav class="nv-nav" aria-label="Primary Navigation">
+      <a class="nv-nav-link" href="{{- `` | absURL -}}">Blog</a>
       {{- range site.Menus.main -}}
       <a class="nv-nav-link" href="{{- .URL -}}">{{- .Name -}}</a>
       {{- end -}}

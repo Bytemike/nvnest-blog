@@ -58,12 +58,18 @@ mainSections = ["post"]
   # answer engines learn ONE consistent entity definition ("Nvnest = document
   # data extraction") instead of several competing ones.
   slogan = "Turn documents into verified data"
-  organizationDescription = "Nvnest is an auditable AI document workspace for bookkeeping & accounting firms. Clients send documents via WhatsApp, Nvnest files and extracts them with masked data and source citations, a human approves everything, and approved documents export as one CSV per client."
+  # Homepage <title>/og:title. site.Title stays "Nvnest" for the post-title
+  # suffix (".Title - Nvnest"); the home page would otherwise be just "Nvnest".
+  homeTitle = "Document Extraction & Audit Guides for Bookkeepers | Nvnest Blog"
 
   # GEO/AEO: public identity of the publishing organization (emitted as JSON-LD
-  # Organization on every page).
-  organizationURL = "https://nvnest.com"
-  organizationLogo = "img/logo.svg"
+  # Organization on every page). Keep these IDENTICAL to the Organization node
+  # on the landing page (https://nvnest.com/#org): same @id (trailing slash in
+  # the URL + "#org"), same description, same logo, same email — one entity.
+  organizationDescription = "Auditable AI document workspace for bookkeepers and accounting firms, with source-linked extraction, human approval, encrypted client workspaces and read-only document history."
+  organizationURL = "https://nvnest.com/"
+  organizationLogo = "https://nvnest.com/favicon.svg"
+  organizationEmail = "sales@nvnest.com"
 
   # GEO/AEO: authoritative profiles for entity grounding (Organization.sameAs).
   # Uncomment and fill in when known:

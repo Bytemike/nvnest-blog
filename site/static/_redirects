@@ -11,6 +11,24 @@
 # Retired pre-2026-11-28 posts -> closest current successor. The nvnest.com
 # Worker (worker/blog-proxy.js, REDIRECTS map) answers these at the edge; the
 # rules below mirror them at the origin.
+# Retired pre-2026-11-28 tags -> closest current tag/post (dead 404s that
+# still had GSC impressions). The public /blog/... URLs are answered by the
+# Worker REDIRECTS map at the edge; these mirror them at the origin.
+# (/blog -> /blog/ itself lives only in the Worker: at the origin the blog
+# home is "/" and there is no "/blog" path to redirect from.)
+/tags/accounts-payable/ /tags/bookkeeping/ 301
+/tags/accounts-payable /tags/bookkeeping/ 301
+/tags/document-extraction/ /post/what-is-an-auditable-ai-document-workspace/ 301
+/tags/document-extraction /post/what-is-an-auditable-ai-document-workspace/ 301
+/tags/invoice-automation/ /post/what-is-an-auditable-ai-document-workspace/ 301
+/tags/invoice-automation /post/what-is-an-auditable-ai-document-workspace/ 301
+/tags/logistics/ /post/organize-client-financial-documents/ 301
+/tags/logistics /post/organize-client-financial-documents/ 301
+/tags/supply-chain/ /post/organize-client-financial-documents/ 301
+/tags/supply-chain /post/organize-client-financial-documents/ 301
+/tags/traceability/ /post/prove-who-approved-a-document/ 301
+/tags/traceability /post/prove-who-approved-a-document/ 301
+
 /post/ap-team-should-verify-data/ /post/prove-who-approved-a-document/ 301
 /post/automate-bill-of-lading/ /post/organize-client-financial-documents/ 301
 /post/click-the-number/ /post/what-is-click-to-source/ 301

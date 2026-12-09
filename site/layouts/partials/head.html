@@ -16,11 +16,14 @@
 
   <!-- title -->
   <title>
-    {{- if not .IsHome -}}{{- .Title }} - {{ end -}}{{- site.Title -}}
+    {{- if .IsHome -}}{{- site.Params.homeTitle | default site.Title -}}
+    {{- else -}}{{- .Title }} - {{- site.Title -}}{{- end -}}
   </title>
 
   <!-- meta -->
-  <meta name="theme-color" />
+  <!-- Blog defaults to the dark theme (see theme-init), so the no-JS default
+       matches it; the inline script updates this when the user picks light. -->
+  <meta name="theme-color" content="#16171B" />
   <!-- theme init is emitted by partials/extend-head.html below -->
 
   <!-- author -->
@@ -123,9 +126,44 @@
   <!---->
   {{- template "_internal/google_analytics.html" . -}}
   <!---->
-  {{- template "_internal/opengraph.html" . -}}
+  {{- /* Custom OG/Twitter (replaces Hugo internals): the home page title must
+         be params.homeTitle, not site.Title ("Nvnest"). Dimensions/alt are
+         only emitted for the known 1200x630 default og-image. */ -}}
+  {{- $ogTitle := cond .IsHome (site.Params.homeTitle | default site.Title) .Title -}}
   <!---->
-  {{- template "_internal/twitter_cards.html" . -}}
+  {{- $ogDesc := site.Params.description | default site.Title -}}
+  <!---->
+  {{- if .IsPage -}}{{- $ogDesc = .Description | default (.Summary | plainify) -}}{{- end -}}
+  <!---->
+  {{- $ogImages := .Params.images | default site.Params.images -}}
+  <meta property="og:url" content="{{- .Permalink -}}" />
+  <meta property="og:site_name" content="{{- site.Title -}}" />
+  <meta property="og:title" content="{{- $ogTitle -}}" />
+  <meta property="og:description" content="{{- $ogDesc | plainify | htmlUnescape -}}" />
+  <meta property="og:locale" content="{{- site.LanguageCode | replaceRE `-` `_` -}}" />
+  {{- if .IsPage }}
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="{{- .Date.Format `2006-01-02T15:04:05Z07:00` -}}" />
+  <meta property="article:modified_time" content="{{- .Lastmod.Format `2006-01-02T15:04:05Z07:00` -}}" />
+  {{- else }}
+  <meta property="og:type" content="website" />
+  {{- end -}}
+  <!---->
+  {{- with $ogImages -}}
+  <meta property="og:image" content="{{- index . 0 | absURL -}}" />
+  {{- if in (index . 0) `og-image.jpg` -}}
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Nvnest — Verified document data" />
+  {{- end -}}
+  {{- end -}}
+  <!---->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{- $ogTitle -}}" />
+  <meta name="twitter:description" content="{{- $ogDesc | plainify | htmlUnescape -}}" />
+  {{- with $ogImages }}
+  <meta name="twitter:image" content="{{- index . 0 | absURL -}}" />
+  {{- end -}}
   <!-- RSS -->
   {{- range .AlternativeOutputFormats -}}
   <link
