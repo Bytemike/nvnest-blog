@@ -1,7 +1,7 @@
 ---
-title: "What Does 'Before the Ledger' Mean in a Bookkeeping Document Workflow?"
+title: "What Does 'Before the Ledger' Mean in Bookkeeping?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Before the ledger means documents are collected, checked and approved in a review workflow before a separate accounting-system handoff."
 tags: ["bookkeeping", "document-workflow"]
 categories: ["Document Workflow"]

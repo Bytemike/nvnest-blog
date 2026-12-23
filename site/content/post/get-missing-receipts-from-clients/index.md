@@ -1,7 +1,7 @@
 ---
 title: "How Do Bookkeepers Get Missing Receipts From Clients?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "A practical follow-up process for missing client receipts: track expected documents, send specific reminders and review replacements before month-end."
 tags: ["missing-receipts", "client-document-collection", "bookkeeping", "whatsapp-document-intake"]
 categories: ["Document Workflow"]
@@ -42,7 +42,7 @@ Receipts are only one part of client paperwork. If the same process includes inv
 
 At the end of each period, review the outstanding list by client. Check whether a submitted file is in the wrong folder, whether the client has replied, and whether an unclear image needs a replacement. The objective is not to pressure a client; it is to make the remaining gap and its owner visible before close.
 
-For an intake routine that helps files arrive with enough context, see [how bookkeepers collect client invoices through WhatsApp](https://nvnest.com/blog/post/collect-client-invoices-through-whatsapp/). For the next document-handling step, read [how bookkeepers turn supplier invoices into clean data](https://nvnest.com/blog/post/turning-supplier-invoices-into-clean-data/).
+For an intake routine that helps files arrive with enough context, see [how bookkeepers collect client invoices through WhatsApp](https://nvnest.com/blog/post/collect-client-invoices-through-whatsapp/). For the next document-handling step, read [how bookkeepers prepare client documents for export](https://nvnest.com/blog/post/prepare-documents-for-export/).
 
 ## Where Nvnest fits
 

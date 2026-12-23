@@ -1,8 +1,8 @@
 ---
-title: "What Should a Bookkeeper Do With Unsorted Client Documents at Month-End?"
+title: "What Should a Bookkeeper Do With Unsorted Documents?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
-description: "Triage unsorted client files with clear ownership, a next action and human review before moving them into the right document category."
+lastmod: 2026-12-24
+description: "Triage unsorted month-end client files with clear ownership, a next action and human review before filing them into the right category."
 tags: ["bookkeeping", "document-workflow"]
 categories: ["Document Workflow"]
 draft: false

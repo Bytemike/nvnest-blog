@@ -1,8 +1,8 @@
 ---
-title: "How Should a Bookkeeper Correct an Incorrect Invoice Total?"
+title: "How Should a Bookkeeper Correct an Invoice Total?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
-description: "A source-first correction workflow for invoice totals: verify the original, record the old and new values, and keep a clear review history."
+lastmod: 2026-12-24
+description: "A source-first correction workflow: check line items and totals against the original, record old and new values, keep a review history."
 tags: ["invoice-correction-workflow", "audit-trail", "document-verification", "bookkeeping"]
 categories: ["Document Workflow"]
 draft: false
@@ -30,11 +30,22 @@ The following method works with a spreadsheet or a document management process; 
 
 A simple log can include the client, document name, field, previous value, corrected value, reason, source page or location, person making the change, approver and timestamp. Follow your firm's own access and retention practices when keeping these records.
 
+## Checking line items before correcting a total
+
+Before treating a total as wrong, check the line items it is built from. A line item normally carries a description, a quantity, a unit price and a line amount; the line amounts should add up to the printed subtotal, and the subtotal plus tax should equal the printed total.
+
+1. **Read each line as printed.** Confirm the description, quantity, unit price and amount for every line, and note where each line sits on the page.
+2. **Check the arithmetic in the direction of the document.** Add the line amounts and compare the sum with the printed subtotal; then check the labelled subtotal, tax and total relationship. Do not recalculate a total from expected values.
+3. **Treat a disagreeing line as its own review item.** A mistyped quantity or an unexpected freight line is often the real source of a "wrong" total. Correcting the total without resolving the line leaves the error in place.
+4. **Keep the extraction beside the source.** When line items are extracted into a working sheet, each value should stay linked to its position on the original page, so a reviewer can check the reading as well as the arithmetic.
+
+If the line amounts disagree with the printed subtotal, the invoice itself may be internally inconsistent; the next section covers that case.
+
 ## When the source itself may be wrong
 
 Sometimes the extracted amount differs from the invoice; in other cases, the invoice total itself conflicts with other amounts or is difficult to read. These are different problems. First determine what the source actually states. If the source is unclear or internally inconsistent, ask for clarification or follow the firm's exception process rather than editing the source value to make it fit an expectation.
 
-For a field that can be checked against a visual source reference, see [how click-to-source traceability helps bookkeepers verify invoice data](https://nvnest.com/blog/post/click-the-number/). If the issue is a conflict between dates or other unclear fields, read [how bookkeepers handle conflicting dates and unclear fields](https://nvnest.com/blog/post/handling-conflicting-dates/).
+For a field that can be checked against a visual source reference, see [how click-to-source traceability helps bookkeepers verify invoice data](https://nvnest.com/blog/post/what-is-click-to-source/). If the issue is a mismatch between dates or other unclear fields, read [how bookkeepers handle mismatched invoice fields](https://nvnest.com/blog/post/conflicting-dates-and-unclear-fields/).
 
 ## What a correction audit trail should answer
 
@@ -67,6 +78,10 @@ Keep the field pending and request a clearer source or clarification. A bookkeep
 ### What should a correction log include?
 
 At minimum, record the document and field, old and new values, reason, source reference, person responsible and date. Include the reviewer or approver if your firm's process requires one.
+
+### How can a bookkeeper check a total against its line items?
+
+Add the line amounts and compare the sum with the printed subtotal, then check the labelled subtotal, tax and total relationship. Keep any disagreeing line item pending until a person resolves it.
 
 ## About Nvnest
 

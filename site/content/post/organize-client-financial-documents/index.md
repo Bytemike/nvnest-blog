@@ -1,7 +1,7 @@
 ---
-title: "How Can a Bookkeeping Firm Organize Client Financial Documents?"
+title: "How Can a Bookkeeping Firm Organize Client Documents?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Create a consistent client folder structure for invoices, receipts, bank statements and spreadsheets, with clear naming, review and follow-up steps."
 tags: ["client-file-organization", "client-folder-structure", "bookkeeping", "document-workspace"]
 categories: ["Document Workflow"]

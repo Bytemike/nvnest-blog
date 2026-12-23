@@ -1,7 +1,7 @@
 ---
-title: "How Do Bookkeepers Prove Who Approved a Client Document and When?"
+title: "How Do Bookkeepers Prove Who Approved a Document?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Keep a review record that connects a client document and decision to the responsible actor, timestamp and any old and new values."
 tags: ["bookkeeping", "document-workflow"]
 categories: ["Document Workflow"]

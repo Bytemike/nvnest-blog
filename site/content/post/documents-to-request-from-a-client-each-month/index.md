@@ -1,7 +1,7 @@
 ---
-title: "What Documents Should a Bookkeeper Request From a Client Each Month?"
+title: "What Documents Should a Bookkeeper Request Each Month?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "A practical monthly request list for bookkeepers, with invoices, receipts, bank statements and spreadsheets organized by client and period."
 tags: ["monthly-document-request-list", "client-document-checklist", "bookkeeping", "month-end-workflow"]
 categories: ["Document Workflow"]

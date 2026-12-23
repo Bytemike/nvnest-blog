@@ -1,7 +1,7 @@
 ---
-title: "What Data Does Nvnest Hide From AI Before It Reads Client Documents?"
+title: "What Client Data Does Nvnest Hide From AI?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Learn how Nvnest tokenizes names, tax IDs, bank numbers and emails before AI reads a file, and how client workspaces are separated."
 tags: ["bookkeeping", "document-workflow"]
 categories: ["Document Workflow"]

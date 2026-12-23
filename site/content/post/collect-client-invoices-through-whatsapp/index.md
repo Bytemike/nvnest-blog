@@ -1,7 +1,7 @@
 ---
-title: "How Can Bookkeepers Collect Client Invoices Through WhatsApp?"
+title: "How Can Bookkeepers Collect Invoices via WhatsApp?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Set up WhatsApp document intake for invoices, reduce missing receipts and file client documents consistently before month-end."
 tags: ["bookkeeping", "document-workflow", "whatsapp-document-intake", "missing-receipts", "client-folders"]
 categories: ["Document Workflow"]
@@ -55,7 +55,7 @@ Before closing a period, review each client’s list and ask:
 
 A list like this will not prevent every delay, but it gives the team a repeatable way to spot gaps and follow up.
 
-For the next step after collection, see [how bookkeepers turn supplier invoices into clean data](https://nvnest.com/blog/post/turning-supplier-invoices-into-clean-data/).
+For the next step after collection, see [how bookkeepers prepare client documents for export](https://nvnest.com/blog/post/prepare-documents-for-export/).
 
 ## Where Nvnest fits
 

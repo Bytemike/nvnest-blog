@@ -1,7 +1,7 @@
 ---
-title: "How Do Bookkeepers Prepare Client Documents for Export to Accounting Software?"
+title: "How Do Bookkeepers Prepare Client Documents for Export?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Prepare a client-by-client document handoff by checking sources, resolving exceptions and approving only reviewed records before CSV export."
 tags: ["bookkeeping", "document-workflow"]
 categories: ["Document Workflow"]

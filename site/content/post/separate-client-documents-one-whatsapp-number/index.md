@@ -1,8 +1,8 @@
 ---
-title: "How Do Bookkeepers Keep Client Documents Separate When Everyone Uses One WhatsApp Number?"
+title: "How Do Bookkeepers Keep Client Documents Separate?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
-description: "Reduce client misfiling risk with clear sender checks, separate client workspaces and a repeatable review process for incoming documents."
+lastmod: 2026-12-24
+description: "Reduce misfiling risk when clients share one WhatsApp number: sender checks, separate client workspaces and a repeatable review process."
 tags: ["bookkeeping", "document-workflow"]
 categories: ["Document Workflow"]
 draft: false

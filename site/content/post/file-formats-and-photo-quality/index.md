@@ -1,7 +1,7 @@
 ---
-title: "What File Formats and Photo Quality Should Bookkeepers Accept From Clients?"
+title: "What File Formats Should Bookkeepers Accept?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Set a clear document intake standard for file types, size, page length and readable photos without confusing receipt with review."
 tags: ["bookkeeping", "document-workflow"]
 categories: ["Document Workflow"]

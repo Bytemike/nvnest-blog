@@ -1,7 +1,7 @@
 ---
-title: "Nvnest vs a Shared Drive or Email Inbox: Where Should Client Documents Live?"
+title: "Nvnest vs a Shared Drive: Where Should Documents Live?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Compare shared drives, email and a document-review workspace by looking at client separation, ownership, source review and export needs."
 tags: ["bookkeeping", "document-workflow"]
 categories: ["Document Workflow"]

@@ -1,7 +1,7 @@
 ---
 title: "What Is Click-to-Source in AI Document Extraction?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Click-to-source connects an extracted value to its location in the original document so a bookkeeper can verify the field before approval."
 tags: ["click-to-source", "source-linked-extraction", "invoice-data-verification", "bookkeeping"]
 categories: ["Document Workflow"]
@@ -35,7 +35,7 @@ In AI document extraction, the software produces a candidate field, such as an i
 
 This changes the verification task from “Does this output look plausible?” to “Does this exact field match the source?” It can also expose cases where the correct value was read but assigned to the wrong label. The human reviewer still makes the decision: a source link is evidence for checking, not an approval or guarantee.
 
-For a fuller overview of traceability, see [how click-to-source helps bookkeepers verify invoice data](https://nvnest.com/blog/post/click-the-number/). For corrections that follow the review, read [how a bookkeeper should correct an incorrect invoice total](https://nvnest.com/blog/post/correct-an-incorrect-invoice-total/).
+For a fuller overview of traceability, see [what an auditable AI document workspace is](https://nvnest.com/blog/post/what-is-an-auditable-ai-document-workspace/). For corrections that follow the review, read [how a bookkeeper should correct an invoice total](https://nvnest.com/blog/post/correct-an-incorrect-invoice-total/).
 
 ## What a reviewer should check
 

@@ -1,7 +1,7 @@
 ---
-title: "Is It Safe to Use AI on Client Invoices and Bank Statements?"
+title: "Is It Safe to Use AI on Client Documents?"
 date: 2026-11-28T00:00:00Z
-lastmod: 2026-11-28
+lastmod: 2026-12-24
 description: "Assess AI use on client invoices and bank statements by checking data handling, human review, access to sources and the record of decisions."
 tags: ["ai-document-privacy", "client-document-privacy", "bookkeeping", "document-verification"]
 categories: ["Document Workflow"]
@@ -38,7 +38,7 @@ Likewise, encryption in transit and at rest describes protection for files in th
 
 Human review remains a separate control. A person should compare a value with the source and decide whether it is correct for the task. If an amount, date or other field is uncertain, it should remain unresolved until a reviewer can verify it or obtain clarification.
 
-For an explanation of how source links and review fit together, see [what an auditable AI document workspace is](https://nvnest.com/blog/post/what-is-an-auditable-ai-document-workspace/). You can also read [how click-to-source traceability helps verify invoice data](https://nvnest.com/blog/post/click-the-number/).
+For an explanation of how source links and review fit together, see [what an auditable AI document workspace is](https://nvnest.com/blog/post/what-is-an-auditable-ai-document-workspace/). You can also read [how click-to-source traceability helps verify invoice data](https://nvnest.com/blog/post/what-is-click-to-source/).
 
 ## Where Nvnest fits
 
